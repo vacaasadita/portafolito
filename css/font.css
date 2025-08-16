@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "batmfa__";
+  src: url(../font/batmfa__.ttf);
+}
+
+@font-face {
+  font-family: "CreatoDisplay-light";
+  src: url(../font/CreatoDisplay-Light.otf);
+}
+
+@font-face {
+  font-family: "CreatoDisplay-Bold";
+  src: url(../font/CreatoDisplay-Bold.otf);
+}
